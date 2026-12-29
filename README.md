@@ -11,4 +11,4 @@ Aplicação web em Streamlit para explorar um conjunto de dados de anúncios de 
 - Gráfico de dispersão entre quilometragem e preço
 
 ### Aplicação online
-https://NOME-DA-APP.onrender.com/
+https://mbaprojeto4.onrender.com
